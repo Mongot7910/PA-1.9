@@ -1,0 +1,35 @@
+DEVELOPER_NAME = "Monique"
+DEVELOPER_ID = "Mongot7910"
+
+# 1. Ask the user to enter their name and Student ID
+user_name = input("Enter your name: ")
+user_id = input("Enter your Student ID: ")
+
+# 2. Ask the user to enter two different whole numbers
+num1 = int(input("Enter the first whole number: "))
+num2 = int(input("Enter the second whole number (different from the first): "))
+
+# 3. Perform three math calculations (Multiplication, Division, Subtraction)
+product = num1 * num2
+quotient = num1 / num2
+difference = num1 - num2
+
+# 4. Output the results showing two decimal places
+print("\n--- Calculation Results ---")
+print(f"Multiplication ({num1} * {num2}): {product:.2f}")
+print(f"Division ({num1} / {num2}): {quotient:.2f}")
+print(f"Subtraction ({num1} - {num2}): {difference:.2f}")
+
+# 5. Determine if the first number is larger or smaller than the second
+print("\n--- Number Comparison ---")
+if num1 > num2:
+    print(f"The first number ({num1}) is larger than the second number ({num2}).")
+elif num1 < num2:
+    print(f"The first number ({num1}) is smaller than the second number ({num2}).")
+else:
+    print(f"Both numbers are equal ({num1}).")
+
+# 6. Output your name and Student ID
+print("\n--- Program Author ---")
+print(f"Name: {DEVELOPER_NAME}")
+print(f"Student ID: {DEVELOPER_ID}")
